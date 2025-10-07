@@ -1,0 +1,42 @@
+# node / package managers
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# test / coverage / artifacts
+coverage/
+*.lcov
+
+# build outputs
+public/assets/
+dist/
+build/
+.cache/
+.tmp/
+
+# tooling
+.eslintcache
+.stylelintcache
+
+# misc
+*.pid
+*.seed
+*.tgz

@@ -1,0 +1,30 @@
+{
+  "name": "indigo-coffee",
+  "version": "1.0.0",
+  "description": "A React web application for your favorite local small-batch coffee roasters over at Indigo Coffee Co.",
+  "main": "index.js",
+  "scripts": {
+  "build": "node scripts/build.mjs",
+  "dev": "node scripts/dev.mjs"
+},
+"browserslist": {
+  "production": [">0.2%", "not dead", "not op_mini all"],
+  "development": ["last 1 chrome version", "last 1 firefox version", "last 1 safari version"]
+  },
+  "keywords": ["react", "javascript", "frontend", "web-app"],
+  "author": "Gary Hagen",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.4",
+    "@babel/preset-react": "^7.27.1",
+    "autoprefixer": "^10.4.21",
+    "esbuild": "^0.25.10",
+    "esbuild-plugin-babel": "^0.2.3",
+    "postcss": "^8.5.6"
+  }
+}
