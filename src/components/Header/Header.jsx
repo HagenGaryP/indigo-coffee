@@ -1,4 +1,5 @@
 import React from 'react';
+import './header.css';
 
 export default function Header() {
   return (
@@ -16,8 +17,6 @@ export default function Header() {
               About
             </a>
           </li>
-        </ul>
-        <ul className="header-nav-list">
           <li className="header-nav-item">
             <a className="header-nav-link" href="/products">
               Products
