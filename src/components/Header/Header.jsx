@@ -6,7 +6,7 @@ export default function Header() {
   return (
     // ToDo: adjust classNames as needed - making names more detailed for now
     <header className="header-container">
-      <div className="header-brand-container">
+      <div className="header-brand-container page-container">
         <NavLink className="header-brand-text" to="/">
           Indigo Coffee Co.
         </NavLink>
