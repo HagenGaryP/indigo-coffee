@@ -7,9 +7,15 @@ const ctx = await context({
   bundle: true,
   format: 'esm',
   sourcemap: true,
+  minify: false,
   entryNames: '[name]',
   define: { 'process.env.NODE_ENV': '"development"' },
-  plugins: [babel()],
+  plugins: [
+    babel({
+      filter: /\.[jt]sx?$/,
+    }),
+  ],
+  loader: { '.css': 'css'}
 });
 
 await ctx.watch();
