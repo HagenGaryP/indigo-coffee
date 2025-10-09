@@ -1,26 +1,27 @@
 import React from 'react';
 import './header.css';
+import { NavLink } from 'react-router-dom';
 
 export default function Header() {
   return (
     // ToDo: adjust classNames as needed - making names more detailed for now
     <header className="header-container">
       <div className="header-brand-container">
-        <a className="header-brand-text" href="/">
+        <NavLink className="header-brand-text" to="/">
           Indigo Coffee Co.
-        </a>
+        </NavLink>
 
         <nav className="header-nav" aria-label="Main">
           <ul className="header-nav-list">
             <li className="header-nav-item">
-              <a className="header-nav-link" href="#" aria-disabled="true">
+              <NavLink className="header-nav-link" to="/about" aria-disabled="true">
                 About
-              </a>
+              </NavLink>
             </li>
             <li className="header-nav-item">
-              <a className="header-nav-link" href="#" aria-disabled="true">
+              <NavLink className="header-nav-link" to="/products" aria-disabled="true">
                 Products
-              </a>
+              </NavLink>
             </li>
           </ul>
         </nav>
