@@ -46,3 +46,32 @@
   outline: 1px dashed #e2e8f0;
   outline-offset: -4px;
 }
+
+.card:focus-within {
+  outline: 2px solid #3b5ccc;
+  outline-offset: 2px;
+}
+
+.card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.card-link:focus-visible {
+  outline: 3px solid #3b5ccc;
+  outline-offset: 3px;
+}
+
+@media (hover: hover) {
+  .card {
+    transition: transform 150ms ease, box-shadow 150ms ease;
+    will-change: transform;
+  }
+
+  .card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(.12);
+  }
+}
+
