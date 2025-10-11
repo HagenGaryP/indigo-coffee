@@ -33,3 +33,16 @@
   color: #64748b;
   overflow-wrap: anywhere;
 }
+
+.card-img-top {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.card-img-placeholder {
+  background: linear-gradient(180deg, #f3f4f6, #e5e7eb);
+  outline: 1px dashed #e2e8f0;
+  outline-offset: -4px;
+}
