@@ -24,7 +24,13 @@ export default function ProductsPage() {
 
         <div className="grid">
           {PRODUCTS.map(p => (
-            <Card key={p.title} title={p.title} description={p.description} />
+            <Card
+              key={p.title}
+              title={p.title}
+              description={p.description}
+              imgSrc="/img/small-batch-coffee.jpeg"
+              imgAlt="Small-batch roasted coffee beans"
+            />
           ))}
         </div>
       </div>
