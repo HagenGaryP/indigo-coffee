@@ -1,5 +1,6 @@
 import { context } from 'esbuild';
 import babel from 'esbuild-plugin-babel';
+import 'dotenv/config';
 
 const ctx = await context({
   entryPoints: ['src/index.js'],
@@ -9,7 +10,10 @@ const ctx = await context({
   sourcemap: true,
   minify: false,
   entryNames: '[name]',
-  define: { 'process.env.NODE_ENV': '"development"' },
+  define: {
+    'process.env.NODE_ENV': '"development"',
+    'process.env.FORMSPREE_ACTION': JSON.stringify(process.env.FORMSPREE_ACTION || '')
+  },
   plugins: [
     babel({
       filter: /\.[jt]sx?$/,
