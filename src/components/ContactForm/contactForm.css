@@ -1,0 +1,60 @@
+/* Contact Form styles */
+
+/* form element styles */
+.form-container {
+  max-width: 36rem;
+  width: 100%;
+  margin: 1rem auto 0;
+  display: grid;
+  justify-items: stretch;
+  gap: 1rem;
+  background: #ffffff;
+  padding: 1.25rem 1.5rem;
+  border-radius: .5rem;
+  box-shadow: 0 0 .75rem rgba(0, 0, 0, .1);
+}
+
+.input-container {
+  display: grid;
+  gap: .375rem;
+}
+
+.input-container label {
+  font-weight: 600;
+  color: #2f4a63;
+}
+
+.input-field {
+  width: 100%;
+  max-width: none;
+  padding: .625rem .75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: .5rem;
+  background: #ffffff;
+  color: #334155;
+  resize: vertical;
+}
+
+.input-field:focus {
+  border-color: #93c5fd;
+  outline: 2px solid #3b5ccc;
+  outline-offset: 2px;
+}
+
+.input-btn {
+  justify-self: center;
+  display: inline-block;
+  padding: .625rem 1rem;
+  border-radius: .5rem;
+  background: #2f4a63;
+  color: #ffffff;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  text-align: center;
+}
+
+.input-btn:hover {
+  filter:brightness(1.1);
+}
+
