@@ -1,9 +1,15 @@
 import React from "react";
 import "./contactForm.css";
 
-export default function ContactForm() {
+export default function ContactForm({
+  formData,
+  handleChange,
+  handleSubmit,
+  status,
+  errors,
+}) {
   return (
-    <form className="form-container" noValidate>
+    <form className="form-container" noValidate onSubmit={handleSubmit}>
       <div className="input-container">
         <label htmlFor="name">Name</label>
         <input
@@ -12,7 +18,11 @@ export default function ContactForm() {
           name="name"
           type="text"
           placeholder="Please enter your name"
+          value={formData.name}
+          onChange={handleChange}
+          required
         />
+        {errors?.name && <p className="form-error">{errors.name}</p>}
       </div>
 
       <div className="input-container">
@@ -23,7 +33,11 @@ export default function ContactForm() {
           name="email"
           type="email"
           placeholder="Please enter your email"
+          value={formData.email}
+          onChange={handleChange}
+          required
         />
+        {errors?.email && <p className="form-error">{errors.email}</p>}
       </div>
 
       <div className="input-container">
@@ -32,14 +46,28 @@ export default function ContactForm() {
           className="input-field"
           id="message"
           name="message"
-          type="text"
           placeholder="Please enter your message"
+          value={formData.message}
+          onChange={handleChange}
+          required
         />
+        {errors?.message && <p className="form-error">{errors.message}</p>}
       </div>
 
-      <button type="submit" className="input-btn">
+      <button
+        type="submit"
+        className="input-btn"
+        disabled={status === "submitting"}
+      >
         Send Message
       </button>
+
+      {status === "success" && (
+        <p className="success">Your message was sent. Thank you!</p>
+      )}
+      {status === "error" && (
+        <p className="error">Something went wrong. Please try again.</p>
+      )}
     </form>
   );
 }

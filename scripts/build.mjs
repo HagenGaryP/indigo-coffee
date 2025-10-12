@@ -1,5 +1,6 @@
 import { build } from 'esbuild';
 import babel from 'esbuild-plugin-babel';
+import 'dotenv/config';
 
 const mode = process.env.NODE_ENV || 'development';
 const isProd = mode === 'production';
@@ -12,7 +13,10 @@ await build({
   sourcemap: !isProd,
   entryNames: '[name]',
   minify: isProd,
-  define: { 'process.env.NODE_ENV': JSON.stringify(mode) },
+  define: {
+    'process.env.NODE_ENV': JSON.stringify(mode),
+    'process.env.FORMSPREE_ACTION': JSON.stringify(process.env.FORMSPREE_ACTION || '')
+  },
   plugins: [
     babel({
       filter: /\.[jt]sx?$/,
