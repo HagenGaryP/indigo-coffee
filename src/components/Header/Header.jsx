@@ -23,6 +23,11 @@ export default function Header() {
                 Products
               </NavLink>
             </li>
+            <li className="header-nav-item">
+              <NavLink className="header-nav-link" to="/contact" aria-disabled="true">
+                Contact Us
+              </NavLink>
+            </li>
           </ul>
         </nav>
       </div>
