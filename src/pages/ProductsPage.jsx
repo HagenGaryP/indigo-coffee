@@ -1,5 +1,6 @@
 import React from "react";
 import Card from "../components/Card/Card.jsx";
+import usePageMeta from "../hooks/usePageMeta.js";
 
 // Mock data for Products
 const PRODUCTS = [
@@ -37,6 +38,11 @@ const PRODUCTS = [
 
 // ProductsPage content
 export default function ProductsPage() {
+  usePageMeta(
+    "Products — Indigo Coffee Co.",
+    "Explore our signature blends: light, medium, and seasonal micro-batch roasts."
+  );
+
   return (
     <section className="section">
       <div className="page-container">

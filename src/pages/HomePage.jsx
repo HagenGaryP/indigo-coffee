@@ -1,5 +1,13 @@
 import React from "react";
+import { NavLink } from "react-router-dom";
+import usePageMeta from "../hooks/usePageMeta";
+
 export default function HomePage() {
+  usePageMeta(
+    "Indigo Coffee Co. — Small-batch roasting in Hauppauge, NY",
+    "Local, sustainable small-batch coffee roaster offering bright, balanced blends."
+  );
+
   return (
     <>
       <section className="section home-hero">
@@ -10,12 +18,12 @@ export default function HomePage() {
             available, here in Hauppauge, NY.
           </p>
           <div className="home-hero-actions">
-            <a className="btn" href="/products">
+            <NavLink className="btn" to="/products">
               Explore blends
-            </a>
-            <a className="btn btn-outline" href="/about">
+            </NavLink>
+            <NavLink className="btn btn-outline" to="/about">
               Our story
-            </a>
+            </NavLink>
           </div>
           <div className="home-hero-media" aria-hidden="true">
             <img
