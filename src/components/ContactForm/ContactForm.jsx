@@ -63,10 +63,14 @@ export default function ContactForm({
       </button>
 
       {status === "success" && (
-        <p className="success">Your message was sent. Thank you!</p>
+        <p className="success" role="status">
+          Your message was sent. Thank you!
+        </p>
       )}
       {status === "error" && (
-        <p className="error">Something went wrong. Please try again.</p>
+        <p className="error" role="status">
+          Something went wrong. Please try again.
+        </p>
       )}
     </form>
   );
