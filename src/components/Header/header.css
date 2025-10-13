@@ -29,7 +29,7 @@
 /* Nav styles */
 
 .header-nav {
-  margin-right: 1rem;
+  margin-right: .5rem;
 }
 
 .header-nav-list {
@@ -48,12 +48,19 @@
   font-size: 1.125rem;
   line-height: 1.1;
   padding: .5rem .625rem;
+  white-space: nowrap;
 }
 
 .header-nav-link[aria-current="page"] {
   text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
+.header-nav-link:focus-visible {
+  outline: 2px solid #3b5ccc;
+  outline-offset: 3px;
+  border-radius: .25rem;
+}
 
 @media (max-width: 480px) {
   .header-brand-container {
@@ -65,7 +72,12 @@
   }
   .header-nav-list {
     justify-content: flex-start;
-    gap: .75rem;
+    gap: .5rem;
+    overflow-x: auto;
+  }
+  .header-nav-link {
+    font-size: 1rem;
+    padding: .375rem .5rem;
   }
 }
 
